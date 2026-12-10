@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Student Registration</h1>
+        <p>Enter your details to register</p>
+    </header>
+
+    <form id="registrationForm">
+
+        <h2>Personal Information</h2>
+
+        <label>Full Name</label>
+        <input type="text" id="name" placeholder="Enter full name" required>
+
+        <label>Email Address</label>
+        <input type="email" id="email" placeholder="Enter email" required>
+
+        <label>Mobile Number</label>
+        <input type="tel" id="phone" placeholder="Enter 10 digit number"
+               pattern="[0-9]{10}" maxlength="10" required>
+
+        <label>Date of Birth</label>
+        <input type="date" id="dob" required>
+
+        <label>Gender</label>
+        <select id="gender" required>
+            <option value="">Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select>
+
+        <h2>Academic Information</h2>
+
+        <label>Course</label>
+        <select id="course" required>
+            <option value="">Select Course</option>
+            <option>B.E. Computer Science</option>
+            <option>B.E. Information Science</option>
+            <option>B.E. Electronics</option>
+            <option>BCA</option>
+            <option>BBA</option>
+        </select>
+
+        <label>College Name</label>
+        <input type="text" id="college"
+               placeholder="Enter college name" required>
+
+        <label>Address</label>
+        <textarea id="address" rows="4"
+                  placeholder="Enter your address" required></textarea>
+
+        <div class="buttons">
+            <button type="submit">Submit Registration</button>
+            <button type="reset" class="reset">Reset</button>
+        </div>
+
+    </form>
+
+    <div id="result">
+        <h2>Registration Successful!</h2>
+        <p><b>Name:</b> <span id="rname"></span></p>
+        <p><b>Email:</b> <span id="remail"></span></p>
+        <p><b>Mobile:</b> <span id="rphone"></span></p>
+        <p><b>Date of Birth:</b> <span id="rdob"></span></p>
+        <p><b>Gender:</b> <span id="rgender"></span></p>
+        <p><b>Course:</b> <span id="rcourse"></span></p>
+        <p><b>College:</b> <span id="rcollege"></span></p>
+        <p><b>Address:</b> <span id="raddress"></span></p>
+    </div>
+
+    <footer>
+        © 2026 Student Registration Portal
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
